@@ -1,0 +1,15 @@
+/home/ovadex/Documents/VS Mod update and create/Lunchbox/vintage-story-lunchbox/VintageLunchbox/bin/Release/Mods/mod/modinfo.json
+/home/ovadex/Documents/VS Mod update and create/Lunchbox/vintage-story-lunchbox/VintageLunchbox/bin/Release/Mods/mod/modicon.png
+/home/ovadex/Documents/VS Mod update and create/Lunchbox/vintage-story-lunchbox/VintageLunchbox/bin/Release/Mods/mod/VintageLunchbox.deps.json
+/home/ovadex/Documents/VS Mod update and create/Lunchbox/vintage-story-lunchbox/VintageLunchbox/bin/Release/Mods/mod/VintageLunchbox.dll
+/home/ovadex/Documents/VS Mod update and create/Lunchbox/vintage-story-lunchbox/VintageLunchbox/bin/Release/Mods/mod/VintageLunchbox.pdb
+/home/ovadex/Documents/VS Mod update and create/Lunchbox/vintage-story-lunchbox/VintageLunchbox/obj/Release/VintageLunchbox.csproj.AssemblyReference.cache
+/home/ovadex/Documents/VS Mod update and create/Lunchbox/vintage-story-lunchbox/VintageLunchbox/obj/Release/VintageLunchbox.GeneratedMSBuildEditorConfig.editorconfig
+/home/ovadex/Documents/VS Mod update and create/Lunchbox/vintage-story-lunchbox/VintageLunchbox/obj/Release/VintageLunchbox.AssemblyInfoInputs.cache
+/home/ovadex/Documents/VS Mod update and create/Lunchbox/vintage-story-lunchbox/VintageLunchbox/obj/Release/VintageLunchbox.AssemblyInfo.cs
+/home/ovadex/Documents/VS Mod update and create/Lunchbox/vintage-story-lunchbox/VintageLunchbox/obj/Release/VintageLunchbox.csproj.CoreCompileInputs.cache
+/home/ovadex/Documents/VS Mod update and create/Lunchbox/vintage-story-lunchbox/VintageLunchbox/obj/Release/VintageLunchbox.sourcelink.json
+/home/ovadex/Documents/VS Mod update and create/Lunchbox/vintage-story-lunchbox/VintageLunchbox/obj/Release/VintageLunchbox.dll
+/home/ovadex/Documents/VS Mod update and create/Lunchbox/vintage-story-lunchbox/VintageLunchbox/obj/Release/refint/VintageLunchbox.dll
+/home/ovadex/Documents/VS Mod update and create/Lunchbox/vintage-story-lunchbox/VintageLunchbox/obj/Release/VintageLunchbox.pdb
+/home/ovadex/Documents/VS Mod update and create/Lunchbox/vintage-story-lunchbox/VintageLunchbox/obj/Release/ref/VintageLunchbox.dll

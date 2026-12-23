@@ -1,0 +1,5 @@
+/home/ovadex/Documents/VS Mod update and create/Lunchbox/vintage-story-lunchbox/VintageLunchbox/bin/Release/Mods/mod/publish/modinfo.json
+/home/ovadex/Documents/VS Mod update and create/Lunchbox/vintage-story-lunchbox/VintageLunchbox/bin/Release/Mods/mod/publish/modicon.png
+/home/ovadex/Documents/VS Mod update and create/Lunchbox/vintage-story-lunchbox/VintageLunchbox/bin/Release/Mods/mod/publish/VintageLunchbox.dll
+/home/ovadex/Documents/VS Mod update and create/Lunchbox/vintage-story-lunchbox/VintageLunchbox/bin/Release/Mods/mod/publish/VintageLunchbox.deps.json
+/home/ovadex/Documents/VS Mod update and create/Lunchbox/vintage-story-lunchbox/VintageLunchbox/bin/Release/Mods/mod/publish/VintageLunchbox.pdb

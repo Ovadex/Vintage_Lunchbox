@@ -1,0 +1,142 @@
+{
+	"code": "cooler",
+	"class": "VintageLunchbox.BlockCooler",
+	"entityClass": "VintageLunchbox.BELunchbox",
+	"behaviors": [
+		{
+			"name": "HorizontalOrientable",
+			"properties": {
+				"dropBlockFace": "north"
+			}
+		}
+	],
+	"variantgroups": [
+		{
+			"code": "wood",
+			"states": [ "aged", "veryaged" ],
+			"loadFromProperties": "block/wood"
+		},
+		{
+			"code": "side",
+			"loadFromProperties": "abstract/horizontalorientation"
+		}
+	],
+	"creativeinventory": {
+		"general": [ "*-north" ],
+		"items": [ "*-north" ]
+	},
+	"attributes": {
+		"defaultSpoilSpeedMult": 0.75,
+		"quantitySlots": 4,
+		"dialogTitleLangCode": "vintagelunchbox:coolercontents"
+	},
+	"drawtype": "json",
+	"blockmaterial": "Wood",
+	"resistance": 1.5,
+	"lightAbsorption": 0,
+	"sidesolid": {
+		"all": false
+	},
+	"sideopaque": {
+		"all": false
+	},
+	"collisionSelectionBox": {
+		"x1": 0.25,
+		"y1": 0,
+		"z1": 0.25,
+		"x2": 0.75,
+		"y2": 0.375,
+		"z2": 0.75
+	},
+	"shapeByType": {
+		"*-north": { "base": "item/cooler", "rotateY": 0 },
+		"*-east": { "base": "item/cooler", "rotateY": 270 },
+		"*-south": { "base": "item/cooler", "rotateY": 180 },
+		"*-west": { "base": "item/cooler", "rotateY": 90 }
+	},
+	"textures": {
+		"wood": {
+			"baseByType": {
+				"*-aged-*": "game:block/wood/planks/aged/aged1",
+				"*-veryaged-*": "game:block/wood/planks/aged/veryaged1",
+				"*-agedebony-*": "game:block/wood/planks/aged/ebony1",
+				"*": "game:block/wood/planks/{wood}1"
+			}
+		}
+	},
+	"maxstacksize": 1,
+	"storageFlags": 1,
+	"materialDensity": 450,
+	"sounds": {
+		"place": "game:block/planks",
+		"break": "game:block/planks",
+		"hit": "game:block/planks"
+	},
+	"guiTransform": {
+		"translation": {
+			"x": 1,
+			"y": 0,
+			"z": 0
+		},
+		"rotation": {
+			"x": -21,
+			"y": 16,
+			"z": 0
+		},
+		"origin": {
+			"x": 0.52,
+			"y": 0.26,
+			"z": 0.5
+		},
+		"scale": 2.3,
+		"rotate": true
+	},
+	"fpHandTransform": {
+		"translation": {
+			"x": 0,
+			"y": 0,
+			"z": 0.3
+		},
+		"rotation": {
+			"x": 20,
+			"y": -73,
+			"z": 10
+		},
+		"scale": 1.5
+	},
+	"tpHandTransform": {
+		"translation": {
+			"x": -0.7,
+			"y": -0.7,
+			"z": -0.8
+		},
+		"rotation": {
+			"x": -19,
+			"y": 81,
+			"z": -27
+		},
+		"scale": 0.68
+	},
+	"groundTransform": {
+		"translation": {
+			"x": 0,
+			"y": 0,
+			"z": 0
+		},
+		"rotation": {
+			"x": 0,
+			"y": 33,
+			"z": 0
+		},
+		"origin": {
+			"x": 0.5,
+			"y": 0,
+			"z": 0.5
+		},
+		"scale": 3
+	},
+	"combustibleProps": {
+		"burnTemperature": 600,
+		"burnDuration": 10
+	}
+}

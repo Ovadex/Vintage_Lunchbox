@@ -1,0 +1,38 @@
+{
+  "ingredientPattern": "PIP,PGP,PMP",
+  "ingredients": {
+    "I": {
+      "type": "block",
+      "code": "game:{ice}",
+      "quantity": 3
+    },
+    "G": {
+      "type": "item",
+      "code": "game:drygrass",
+      "quantity": 5
+    },
+    "M": {
+      "type": "item",
+      "code": "game:ingot-{metal}",
+      "quantity": 1
+    },
+    "P": {
+      "type": "item",
+      "code": "game:plank-*",
+      "name": "wood",
+      "quantity": 2,
+      "skipVariants": [ "agedacacia", "agedebony", "rottenebony" ]
+    }
+  },
+  "allowedVariants": {
+    "metal": [ "zinc", "tin" ],
+    "ice": [ "glacierice", "ice-glacier" ]
+  },
+  "width": 3,
+  "height": 3,
+  "output": {
+    "type": "block",
+    "code": "cooler-{wood}-north"
+  }
+}
+

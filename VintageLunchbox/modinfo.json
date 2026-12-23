@@ -1,0 +1,13 @@
+{
+    "$schema": "https://moddbcdn.vintagestory.at/schema/modinfo.latest.json",
+    "type": "code",
+    "modid": "vintagelunchbox",
+    "name": "Vintage Lunchbox",
+    "authors": [ "azurempress" ],
+    "description": "Adds various storage containers which automatically feeds the player when hungry.",
+    "version": "1.0.5",
+    "dependencies": {
+        "game": "1.22.0"
+    },
+	"website": "https://github.com/pmarincak/vintage-story-lunchbox"
+}

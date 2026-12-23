@@ -1,0 +1,12 @@
+{
+	"block-lunchbox-*": "Lunchbox",
+	"blockdesc-lunchbox-*": "Place on the ground to load food. Keep on your hotbar to eat automatically when hungry.",
+	"block-cooler-*": "Cooler",
+	"blockdesc-cooler-*": "Place on the ground to load food. Slows spoilage and feeds automatically when kept on your hotbar.",
+	"item-temporal-backpack": "Temporal Backpack",
+	"itemdesc-temporal-backpack": "18-slot backpack (4 food-only slots, 14 general slots) that slows spoilage and feeds automatically when hungry.",
+	"lunchboxcontents": "Lunchbox",
+	"coolercontents": "Cooler",
+	"temporalbackpackcontents": "Temporal Backpack Contents",
+	"hotkey-togglebackpackglow": "Toggle Temporal Backpack Glow"
+}
